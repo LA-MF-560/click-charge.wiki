@@ -11,4 +11,7 @@ Ok, you all Elites, Auto_Experts & Factory_Infrastructure, deliver expected or d
 
 Newest update a GMC Sierra AT4 solar_EV based in Australia with 768hp await for..
 
+GMC SPA_Recreation card
+
+
 Nice weekend Everybody.
